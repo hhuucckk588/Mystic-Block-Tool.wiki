@@ -1,2 +1,2 @@
 ## **POG**
-[pogchamp](https://github.com/hhuucckk588/Mystic-Block-Tool/wiki/wands)
+[**pogchamp**](https://github.com/hhuucckk588/Mystic-Block-Tool/wiki/wands)
