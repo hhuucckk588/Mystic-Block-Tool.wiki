@@ -1,1 +1,1 @@
-To Learn About The [Wands](wiki/wands)
+To Learn About The [Wands](https://github.com/hhuucckk588/Mystic-Block-Tool/wiki/wands)
