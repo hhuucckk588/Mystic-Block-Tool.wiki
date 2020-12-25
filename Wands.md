@@ -1,2 +1,41 @@
 Hi
-# Ex
+# Powers
+
+sdfsd
+
+
+
+fsdfsdfdsfsdfds
+
+
+
+
+
+
+
+
+fdsfdsfdsfsdf
+
+
+
+
+
+
+
+
+dsfdsf
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Recipes
